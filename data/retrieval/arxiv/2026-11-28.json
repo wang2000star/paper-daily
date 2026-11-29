@@ -1,0 +1,101 @@
+{
+  "record_type": "public_coverage_summary",
+  "date": "2026-11-28",
+  "window_start": "2026-11-28T12:00:00Z",
+  "window_end": "2026-11-29T12:00:00Z",
+  "source_scope": "arxiv_only",
+  "counts": {
+    "candidate_count": 0,
+    "abstract_screened_count": 0,
+    "selected_count": 0,
+    "partial_text_review_count": 0,
+    "full_text_review_count": 0
+  },
+  "confirmed_announcement_count": 0,
+  "unconfirmed_announcement_count": 0,
+  "official_sources": [
+    "https://rss.arxiv.org/rss/cs",
+    "https://arxiv.org/list/cs/new?skip=0&show=2000",
+    "https://rss.arxiv.org/rss/math",
+    "https://arxiv.org/list/math/new?skip=0&show=2000",
+    "https://info.arxiv.org/help/availability.html"
+  ],
+  "zero_inventory_verification": {
+    "complete": true,
+    "confirmed_new_count": 0,
+    "checked_at": "2026-11-29T12:03:31.039422+00:00",
+    "official_sources": [
+      {
+        "url": "https://rss.arxiv.org/rss/cs",
+        "http_status": 200,
+        "checked_at": "2026-11-29T12:03:15.537464+00:00",
+        "sha256": "d229eb33addda2af7ca1a6573fff14c1c4161c1665c538edcae9d305ffb6c4fe",
+        "bytes": 880,
+        "item_count": 0,
+        "pubDate": "Sun, 29 Nov 2026 00:00:00 -0500",
+        "lastBuildDate": "Sun, 29 Nov 2026 05:00:00 +0000"
+      },
+      {
+        "url": "https://arxiv.org/list/cs/new?skip=0&show=2000",
+        "http_status": 200,
+        "checked_at": "2026-11-29T12:03:13.934870+00:00",
+        "sha256": "9dc041403a2cf6aead2df5539c8654c2d1a5a46254248458801b810c43670993",
+        "bytes": 4551019,
+        "headings": [
+          "Showing new listings for Thursday, 26 November 2026",
+          "New submissions (showing 875 of 875 entries)",
+          "Cross submissions (showing 78 of 78 entries)",
+          "Replacement submissions (showing 496 of 496 entries)"
+        ],
+        "page_entries": 1449
+      },
+      {
+        "url": "https://rss.arxiv.org/rss/math",
+        "http_status": 200,
+        "checked_at": "2026-11-29T12:03:15.529233+00:00",
+        "sha256": "9e31fd6c3ba9513ff7fc52592c6cdbde127e32e670ae2f618b81a82996f9feed",
+        "bytes": 888,
+        "item_count": 0,
+        "pubDate": "Sun, 29 Nov 2026 00:00:00 -0500",
+        "lastBuildDate": "Sun, 29 Nov 2026 05:00:02 +0000"
+      },
+      {
+        "url": "https://arxiv.org/list/math/new?skip=0&show=2000",
+        "http_status": 200,
+        "checked_at": "2026-11-29T12:03:13.878870+00:00",
+        "sha256": "1f9f865e2e9be965fcedd774ecbdbb828a966c00832557a9e2e1b12efb3eed1a",
+        "bytes": 1710335,
+        "headings": [
+          "Showing new listings for Thursday, 26 November 2026",
+          "New submissions (showing 379 of 379 entries)",
+          "Cross submissions (showing 61 of 61 entries)",
+          "Replacement submissions (showing 261 of 261 entries)"
+        ],
+        "page_entries": 701
+      },
+      {
+        "url": "https://info.arxiv.org/help/availability.html",
+        "http_status": 200,
+        "checked_at": "2026-11-29T12:03:14.122869+00:00",
+        "sha256": "e054afc2f04462318839cc5eca7d42843dbb5161ce7a791dde2e1f586d29a990",
+        "bytes": 90929,
+        "schedule": "美东周日至周四 20:00 公告；周五和周六不公告。11 月 26 日感恩节暂停公告。窗口对应美东周六 07:00 至周日 07:00。"
+      }
+    ],
+    "current_rss_items": {
+      "cs": 0,
+      "math": 0
+    },
+    "rss_are_current_dated_complete_xml": true,
+    "new_lists_are_complete_prior_batch": true,
+    "pending_boundary_items": 0
+  },
+  "limitations": [
+    "本期确认新公告 0 篇，实际摘要初筛 0 篇，精选 0 篇。截止后，计算机科学和数学的官方 RSS 均无条目；官方新稿页面显示的 11 月 26 日清单对应窗口开始前的公告。按 arXiv 日程，美东周五和周六不安排公告，本期没有首次公告的新稿。",
+    "结论依据截止后的官方快照，不是对每篇论文首次可访问时刻的独立监测。"
+  ],
+  "pagination": {
+    "cs": "1 页，show=2000；11 月 26 日列表共 1449 条（含修订），全部属窗口开始前的列表批次。",
+    "math": "1 页，show=2000；11 月 26 日列表共 701 条（含修订），全部属窗口开始前的列表批次。"
+  }
+}
