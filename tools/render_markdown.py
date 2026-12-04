@@ -16,6 +16,8 @@ def render_paper(p,include_code=False):
  lines=[f"#### {p['title_zh']}",'',f"**原标题：** [{p['title']}]({p['url']})",'',f"**作者：** {'、'.join(p['authors'])}",'',f"**作者与机构简介：** {p['author_intro']}",'']
  lines += ['- '+x for x in p.get('author_institutions',[])]
  lines += ['',f"**arXiv 主分类：** {group_label(p['arxiv_group'])} / {category_label(p['primary_category'])}；**交叉分类：** {'；'.join(category_label(c) for c in p['cross_categories']) or '无'}",'',f"**日期与版本：** {'首次公告' if p.get('first_date_kind')=='announcement' else '首次记录'} {p['first_date'] or '未核实'}；更新 {p['updated_date'] or '未核修订日'}；{p['version']}；{p['publication_status']}。",'',f"**{time_label}：** {p.get('public_at') or '精确时间未确认'}（精度：{precision_label}）；[时间证据]({p['public_time_source']})。"]
+ if 'v1_submitted_at' in p:
+  lines += ['',f"**arXiv v1 提交时间（UTC）：** {p['v1_submitted_at'] or '未核实具体时间'}；[Submission history]({p.get('v1_submission_evidence',p['url'])})。"]
  if p.get('public_time_range'):
   r=p['public_time_range'];lines += [f"**已证实时间区间：** [{r['start']}, {r['end']})。"]
  if p.get('date_note'):lines+=['**日期说明：** '+p['date_note']]
