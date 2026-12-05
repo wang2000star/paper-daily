@@ -1,7 +1,18 @@
 {
   "schema_version": 3,
-  "latest": "2026-12-03",
+  "latest": "2026-12-04",
   "issues": [
+    {
+      "date": "2026-12-04",
+      "kind": "arXiv 日报 · 无新增",
+      "path": "data/arxiv/2026-12-04.json",
+      "report": "reports/arxiv/2026-12-04.md",
+      "confirmed_count": 0,
+      "pending_count": 0,
+      "candidate_count": 0,
+      "abstract_screened_count": 0,
+      "selected_count": 0
+    },
     {
       "date": "2026-12-03",
       "kind": "arXiv 全量初筛精选",
