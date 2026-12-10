@@ -1,0 +1,41 @@
+{
+  "record_type": "public_coverage_summary",
+  "source_scope": "arxiv_only",
+  "date": "2026-12-09",
+  "window_start": "2026-12-09T12:00:00Z",
+  "window_end": "2026-12-10T12:00:00Z",
+  "counts": {
+    "candidate_count": 1309,
+    "abstract_screened_count": 1309,
+    "selected_count": 168,
+    "partial_text_review_count": 85,
+    "full_text_review_count": 0
+  },
+  "official_sources": [
+    "https://arxiv.org/list/cs/new?skip=0&show=2000",
+    "https://arxiv.org/list/math/new?skip=0&show=2000",
+    "https://rss.arxiv.org/rss/astro-ph",
+    "https://rss.arxiv.org/rss/cond-mat",
+    "https://rss.arxiv.org/rss/econ",
+    "https://rss.arxiv.org/rss/eess",
+    "https://rss.arxiv.org/rss/gr-qc",
+    "https://rss.arxiv.org/rss/hep-th",
+    "https://rss.arxiv.org/rss/math-ph",
+    "https://rss.arxiv.org/rss/nlin",
+    "https://rss.arxiv.org/rss/physics",
+    "https://rss.arxiv.org/rss/q-bio",
+    "https://rss.arxiv.org/rss/q-fin",
+    "https://rss.arxiv.org/rss/quant-ph",
+    "https://rss.arxiv.org/rss/stat",
+    "https://rss.arxiv.org/rss/cs",
+    "https://rss.arxiv.org/rss/math"
+  ],
+  "limitations": [
+    "从计算机科学与数学的 arXiv 新稿及交叉公告识别 1,325 个去重条目，确认 1,309 篇在本期首次公告，逐篇审读完整摘要。10 项首次公告证据不足，6 项非首版，均不计入。精选 168 篇，其中局部正文核读 85 篇、摘要级 83 篇。未入选表示本期编辑优先级，不作质量定论。",
+    "按贡献的实质性、证据清晰度及可复用性择要；优先核查重要或高影响主张。局部正文读解不等于独立证实。"
+  ],
+  "pagination": {
+    "cs": "官方列表每页上限 2,000，单页覆盖 1466 条全分段条目；与本批 RSS 并查。",
+    "math": "官方列表每页上限 2,000，单页覆盖 758 条全分段条目；与本批 RSS 并查。"
+  }
+}
