@@ -1,0 +1,30 @@
+{
+  "record_type": "public_coverage_summary",
+  "source_scope": "arxiv_only",
+  "date": "2026-11-19",
+  "window_start": "2026-11-19T12:00:00Z",
+  "window_end": "2026-11-20T12:00:00Z",
+  "counts": {
+    "candidate_count": 1217,
+    "abstract_screened_count": 1217,
+    "selected_count": 137,
+    "partial_text_review_count": 115,
+    "full_text_review_count": 0
+  },
+  "official_sources": [
+    "https://arxiv.org/list/cs/new?skip=0&show=2000",
+    "https://arxiv.org/list/math/new?skip=0&show=2000",
+    "https://rss.arxiv.org/rss/cs",
+    "https://rss.arxiv.org/rss/math"
+  ],
+  "pagination": {
+    "cs": "skip=0 show=2000，822 新稿 / 70 交叉 / 490 修订",
+    "math": "skip=0 show=2000，340 新稿 / 62 交叉 / 272 修订"
+  },
+  "limitations": [
+    "批次时间并非逐篇实测可访问时间。",
+    "局部正文解读仅覆盖注明部分。"
+  ],
+  "confirmed_announcement_count": 1212,
+  "unconfirmed_announcement_count": 0
+}

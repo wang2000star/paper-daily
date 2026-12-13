@@ -157,6 +157,17 @@
       "selected_count": 0
     },
     {
+      "date": "2026-11-19",
+      "kind": "arXiv 全量初筛精选",
+      "path": "data/arxiv/2026-11-19.json",
+      "report": "reports/arxiv/2026-11-19.md",
+      "confirmed_count": 137,
+      "pending_count": 0,
+      "candidate_count": 1217,
+      "abstract_screened_count": 1217,
+      "selected_count": 137
+    },
+    {
       "date": "2026-11-18",
       "kind": "arXiv 全量候选初筛精选",
       "path": "data/arxiv/2026-11-18.json",
