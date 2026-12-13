@@ -1,0 +1,219 @@
+{
+  "record_type": "public_coverage_summary",
+  "source_scope": "arxiv_only",
+  "date": "2026-11-30",
+  "window_start": "2026-11-30T12:00:00Z",
+  "window_end": "2026-12-01T12:00:00Z",
+  "counts": {
+    "candidate_count": 3039,
+    "abstract_screened_count": 3039,
+    "selected_count": 478,
+    "partial_text_review_count": 68,
+    "full_text_review_count": 0
+  },
+  "confirmed_announcement_count": 3023,
+  "unconfirmed_announcement_count": 0,
+  "official_sources": [
+    "https://arxiv.org/list/cs/new?skip=0&show=2000",
+    "https://arxiv.org/list/cs/new?skip=2000&show=2000",
+    "https://arxiv.org/list/math/new?skip=0&show=2000",
+    "https://rss.arxiv.org/rss/cs",
+    "https://rss.arxiv.org/rss/math",
+    "https://rss.arxiv.org/rss/econ",
+    "https://rss.arxiv.org/rss/cond-mat",
+    "https://rss.arxiv.org/rss/astro-ph",
+    "https://rss.arxiv.org/rss/nlin",
+    "https://rss.arxiv.org/rss/hep-lat",
+    "https://rss.arxiv.org/rss/quant-ph",
+    "https://rss.arxiv.org/rss/math-ph",
+    "https://rss.arxiv.org/rss/hep-th",
+    "https://rss.arxiv.org/rss/hep-ph",
+    "https://rss.arxiv.org/rss/q-bio",
+    "https://rss.arxiv.org/rss/eess",
+    "https://rss.arxiv.org/rss/stat",
+    "https://rss.arxiv.org/rss/physics",
+    "https://rss.arxiv.org/rss/gr-qc",
+    "https://rss.arxiv.org/rss/q-fin",
+    "https://rss.arxiv.org/rss/cond-mat",
+    "https://rss.arxiv.org/rss/cond-mat",
+    "https://rss.arxiv.org/rss/hep-th",
+    "https://rss.arxiv.org/rss/quant-ph",
+    "https://arxiv.org/list/math.GR/2026-11?show=2000",
+    "https://arxiv.org/list/cs.AI/2026-11?show=2000",
+    "https://arxiv.org/list/cs.SE/2026-01?show=2000",
+    "https://arxiv.org/list/cs.CR/2026-10?show=2000",
+    "https://arxiv.org/list/eess.SP/2026-10?show=2000",
+    "https://arxiv.org/list/cs.AI/2026-10?show=2000&skip=2000"
+  ],
+  "pagination": {
+    "cs": {
+      "rss": {
+        "url": "https://rss.arxiv.org/rss/cs",
+        "bytes": 4228701,
+        "sha256": "d8a9171cfaf568a0ac0f5fa6e660677ab4fe022ed86392b68ffaf6b020736484",
+        "batchUTC": "2026-12-01T05:00:00+00:00",
+        "build": "Tue, 01 Dec 2026 09:21:48 +0000",
+        "counts": {
+          "new": 1900,
+          "cross": 100
+        }
+      },
+      "pages": [
+        {
+          "url": "https://arxiv.org/list/cs/new?skip=0&show=2000",
+          "date": "Tuesday, 1 December 2026",
+          "total_all_sections": 2991,
+          "page_sections": {
+            "new": 1900,
+            "cross": 100
+          },
+          "bytes": 6235703,
+          "sha256": "4643bcd9df4503fa1d2ab67c8c91b89bd4c8fe52903dade373069111178a82c9"
+        },
+        {
+          "url": "https://arxiv.org/list/cs/new?skip=2000&show=2000",
+          "date": "Tuesday, 1 December 2026",
+          "total_all_sections": 2991,
+          "page_sections": {
+            "cross": 63,
+            "replace": 928
+          },
+          "bytes": 3079465,
+          "sha256": "b7bada80d915c1ed1225b755cccace06b2367e42139d077ecbc3475af134caf6"
+        }
+      ],
+      "list_only": {
+        "new": [],
+        "cross": [
+          "2611.40002",
+          "2611.40041",
+          "2611.40043",
+          "2611.40068",
+          "2611.40075",
+          "2611.40116",
+          "2611.40192",
+          "2611.40254",
+          "2611.40278",
+          "2611.40286",
+          "2611.40312",
+          "2611.40422",
+          "2611.40496",
+          "2611.40499",
+          "2611.40512",
+          "2611.40531",
+          "2611.40540",
+          "2611.40551",
+          "2611.40559",
+          "2611.40561",
+          "2611.40625",
+          "2611.40648",
+          "2611.40660",
+          "2611.40663",
+          "2611.40665",
+          "2611.40689",
+          "2611.40690",
+          "2611.40734",
+          "2611.40740",
+          "2611.40803",
+          "2611.40870",
+          "2611.40881",
+          "2611.40889",
+          "2611.40981",
+          "2611.40991",
+          "2611.41034",
+          "2611.41065",
+          "2611.41080",
+          "2611.41087",
+          "2611.41114",
+          "2611.41289",
+          "2611.41321",
+          "2611.41340",
+          "2611.41356",
+          "2611.41376",
+          "2611.41390",
+          "2611.41401",
+          "2611.41403",
+          "2611.41411",
+          "2611.41428",
+          "2611.41431",
+          "2611.41432",
+          "2611.41464",
+          "2611.41498",
+          "2611.41529",
+          "2611.41541",
+          "2611.41559",
+          "2611.41566",
+          "2611.41592",
+          "2611.41596",
+          "2611.41622",
+          "2611.41650",
+          "2611.41765",
+          "2611.41766",
+          "2611.41770",
+          "2611.41812",
+          "2611.41813",
+          "2611.41851",
+          "2611.41853",
+          "2611.41856"
+        ]
+      },
+      "rss_only": {
+        "new": [],
+        "cross": [
+          "2407.17053",
+          "2411.07449",
+          "2601.02410",
+          "2610.12893",
+          "2610.42039",
+          "2611.24206",
+          "2611.37388"
+        ]
+      }
+    },
+    "math": {
+      "rss": {
+        "url": "https://rss.arxiv.org/rss/math",
+        "bytes": 2854164,
+        "sha256": "8eddd6ff7a27bee33d68ee65fe23d3cb699651c2217d89c147b8b0a6882eda7f",
+        "batchUTC": "2026-12-01T05:00:00+00:00",
+        "build": "Tue, 01 Dec 2026 09:22:12 +0000",
+        "counts": {
+          "new": 1013,
+          "cross": 151,
+          "replace": 470,
+          "replace-cross": 92
+        }
+      },
+      "pages": [
+        {
+          "url": "https://arxiv.org/list/math/new?skip=0&show=2000",
+          "date": "Tuesday, 1 December 2026",
+          "total_all_sections": 1723,
+          "page_sections": {
+            "new": 1013,
+            "cross": 148,
+            "replace": 562
+          },
+          "bytes": 4173700,
+          "sha256": "1fee2e74a2bf1b31a9a2e6bfe3733c251a5d8f765a3fff16a2e96e465fca2c34"
+        }
+      ],
+      "list_only": {
+        "new": [],
+        "cross": []
+      },
+      "rss_only": {
+        "new": [],
+        "cross": [
+          "2610.08644",
+          "2611.21700",
+          "2611.35829"
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "从计算机科学与数学的新稿和交叉公告去重识别 3,039 条，完整摘要逐篇审读。确认 3,023 篇首次公告；16 项为较早公告或修订，已排除，无待核实条目。精选 478 篇，其中 68 篇局部正文解读，410 篇摘要级。未入选只反映本期编辑优先级。",
+    "按问题重要性、研究方法、证据清晰度与可复用性选稿；重要主张保留原作者归属。"
+  ]
+}
