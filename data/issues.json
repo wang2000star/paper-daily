@@ -80,6 +80,17 @@
       "selected_count": 106
     },
     {
+      "date": "2026-12-01",
+      "kind": "arXiv 全量初筛精选",
+      "path": "data/arxiv/2026-12-01.json",
+      "report": "reports/arxiv/2026-12-01.md",
+      "confirmed_count": 191,
+      "pending_count": 0,
+      "candidate_count": 1852,
+      "abstract_screened_count": 1852,
+      "selected_count": 191
+    },
+    {
       "date": "2026-11-28",
       "kind": "arXiv 日报 · 无新增",
       "path": "data/arxiv/2026-11-28.json",

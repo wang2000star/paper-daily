@@ -1,0 +1,149 @@
+{
+  "record_type": "public_coverage_summary",
+  "source_scope": "arxiv_only",
+  "date": "2026-12-01",
+  "window_start": "2026-12-01T12:00:00Z",
+  "window_end": "2026-12-02T12:00:00Z",
+  "counts": {
+    "candidate_count": 1852,
+    "abstract_screened_count": 1852,
+    "selected_count": 191,
+    "partial_text_review_count": 34,
+    "full_text_review_count": 0
+  },
+  "confirmed_announcement_count": 1822,
+  "unconfirmed_announcement_count": 0,
+  "official_sources": [
+    "https://arxiv.org/list/cs/new?skip=0&show=2000",
+    "https://arxiv.org/list/math/new?skip=0&show=2000",
+    "https://rss.arxiv.org/rss/cs",
+    "https://rss.arxiv.org/rss/math",
+    "https://rss.arxiv.org/rss/econ",
+    "https://rss.arxiv.org/rss/cond-mat",
+    "https://rss.arxiv.org/rss/astro-ph",
+    "https://rss.arxiv.org/rss/nlin",
+    "https://rss.arxiv.org/rss/hep-lat",
+    "https://rss.arxiv.org/rss/quant-ph",
+    "https://rss.arxiv.org/rss/math-ph",
+    "https://rss.arxiv.org/rss/hep-th",
+    "https://rss.arxiv.org/rss/hep-ph",
+    "https://rss.arxiv.org/rss/q-bio",
+    "https://rss.arxiv.org/rss/eess",
+    "https://rss.arxiv.org/rss/stat",
+    "https://rss.arxiv.org/rss/physics",
+    "https://rss.arxiv.org/rss/gr-qc",
+    "https://rss.arxiv.org/rss/q-fin",
+    "https://arxiv.org/list/cs.SE/2015-04?show=2000",
+    "https://arxiv.org/list/eess.SY/2015-07?show=2000",
+    "https://arxiv.org/list/cs.RO/2025-02?show=2000",
+    "https://arxiv.org/list/cs.CY/2025-08?show=2000",
+    "https://arxiv.org/list/hep-ph/2026-09?show=2000",
+    "https://arxiv.org/list/cs.AI/2026-09?show=2000",
+    "https://arxiv.org/list/cs.LG/2026-10?show=2000",
+    "https://arxiv.org/list/math.AP/2026-10?show=2000",
+    "https://arxiv.org/list/cs.AI/2026-11?show=2000",
+    "https://arxiv.org/list/math.AG/2026-11?show=2000",
+    "https://arxiv.org/list/quant-ph/2026-11?show=2000"
+  ],
+  "pagination": {
+    "cs": {
+      "rss": {
+        "url": "https://rss.arxiv.org/rss/cs",
+        "bytes": 4219409,
+        "sha256": "c3ae6dbb7cbc76e10b125c5691e879b98a25e2920ddd717b621da4c3b9ebab15",
+        "batchUTC": "2026-12-02T05:00:00+00:00",
+        "build": "Wed, 02 Dec 2026 06:23:55 +0000",
+        "counts": {
+          "new": 1192,
+          "cross": 122,
+          "replace": 610,
+          "replace-cross": 61
+        }
+      },
+      "pages": [
+        {
+          "url": "https://arxiv.org/list/cs/new?skip=0&show=2000",
+          "date": "Wednesday, 2 December 2026",
+          "total_all_sections": 1972,
+          "page_sections": {
+            "new": 1192,
+            "cross": 109,
+            "replace": 671
+          },
+          "bytes": 6231201,
+          "sha256": "51de223a5555f00bda385ceb10b859bfeb2eb14ddb0cbde4ef38edfd96197251"
+        }
+      ],
+      "list_only": {
+        "new": [],
+        "cross": []
+      },
+      "rss_only": {
+        "new": [],
+        "cross": [
+          "1504.03477",
+          "1507.04300",
+          "1507.05991",
+          "2502.01071",
+          "2508.11738",
+          "2609.31763",
+          "2610.03618",
+          "2610.08815",
+          "2611.06491",
+          "2611.24650",
+          "2611.38375",
+          "2611.38629",
+          "2611.41298"
+        ]
+      }
+    },
+    "math": {
+      "rss": {
+        "url": "https://rss.arxiv.org/rss/math",
+        "bytes": 1670404,
+        "sha256": "0f265a201bd3940e6ab7411aac61f7f825335cb1e45ff9530fcbbb3937180bc1",
+        "batchUTC": "2026-12-02T05:00:00+00:00",
+        "build": "Wed, 02 Dec 2026 06:23:58 +0000",
+        "counts": {
+          "new": 562,
+          "cross": 109,
+          "replace": 281,
+          "replace-cross": 50
+        }
+      },
+      "pages": [
+        {
+          "url": "https://arxiv.org/list/math/new?skip=0&show=2000",
+          "date": "Wednesday, 2 December 2026",
+          "total_all_sections": 996,
+          "page_sections": {
+            "new": 562,
+            "cross": 103,
+            "replace": 331
+          },
+          "bytes": 2436021,
+          "sha256": "61cd04fac19e65b0ff1334e1fd161cf41755acec4f7d8d71428a7c95fd06fb4f"
+        }
+      ],
+      "list_only": {
+        "new": [],
+        "cross": []
+      },
+      "rss_only": {
+        "new": [],
+        "cross": [
+          "2610.31088",
+          "2611.17120",
+          "2611.20898",
+          "2611.34526",
+          "2611.40467",
+          "2611.41598"
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "从计算机科学与数学的新稿和交叉公告去重识别 1,852 条，完整摘要逐篇审读。确认 1,822 篇首次公告；30 项为较早公告或修订，已排除，无待核实条目。精选 191 篇，其中 34 篇局部正文解读，157 篇摘要级。未入选只反映本期编辑优先级。",
+    "按问题重要性、研究方法、证据清晰度与可复用性选稿；重要主张保留原作者归属。"
+  ]
+}
