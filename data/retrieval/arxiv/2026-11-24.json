@@ -1,0 +1,167 @@
+{
+  "record_type": "public_coverage_summary",
+  "date": "2026-11-24",
+  "window_start": "2026-11-24T12:00:00Z",
+  "window_end": "2026-11-25T12:00:00Z",
+  "source_scope": "arxiv_only",
+  "counts": {
+    "candidate_count": 1454,
+    "abstract_screened_count": 1454,
+    "selected_count": 259,
+    "partial_text_review_count": 56,
+    "full_text_review_count": 0
+  },
+  "limitations": [
+    "首次公开以官方公告批次而非 v1 提交日计；官方 RSS 批次不是逐篇精确上线。",
+    "只覆盖 arXiv cs 和 math 官方新公告与其交叉分类。仅为核对首次公告，补看交叉稿主学科 RSS。",
+    "学术摘要为原创概括；局部正文核读不是实验复现或完整证明审核。"
+  ],
+  "official_sources": [
+    "https://arxiv.org/list/cs/new",
+    "https://arxiv.org/list/math/new",
+    "https://rss.arxiv.org/rss/cs",
+    "https://rss.arxiv.org/rss/math",
+    "https://info.arxiv.org/help/availability.html",
+    "https://rss.arxiv.org/rss/cond-mat",
+    "https://rss.arxiv.org/rss/eess",
+    "https://rss.arxiv.org/rss/gr-qc",
+    "https://rss.arxiv.org/rss/hep-ph",
+    "https://rss.arxiv.org/rss/hep-th",
+    "https://rss.arxiv.org/rss/math-ph",
+    "https://rss.arxiv.org/rss/nlin",
+    "https://rss.arxiv.org/rss/physics",
+    "https://rss.arxiv.org/rss/q-bio",
+    "https://rss.arxiv.org/rss/quant-ph",
+    "https://rss.arxiv.org/rss/stat"
+  ],
+  "pagination": {
+    "cs": {
+      "rss": {
+        "last_build": "Wed, 25 Nov 2026 05:24:29 +0000",
+        "batch": "Wed, 25 Nov 2026 00:00:00 -0500",
+        "batch_utc": "2026-11-25T05:00:00+00:00",
+        "entries": {
+          "new": 986,
+          "cross": 74,
+          "replace": 480,
+          "replace-cross": 39
+        },
+        "size_bytes": 3335728,
+        "sha256": "09f660b860ef063d2d4893d5e6a2ec72910309cddafab6825d89cccffb4816a5",
+        "url": "https://rss.arxiv.org/rss/cs"
+      },
+      "html_pages": [
+        {
+          "url": "https://arxiv.org/list/cs/new?skip=0&show=2000",
+          "listing": "Wednesday, 25 November 2026",
+          "nominal_total": 1574,
+          "sections": {
+            "new": {
+              "label": "New submissions (showing 986 of 986 entries)",
+              "actual_entries": 986
+            },
+            "cross": {
+              "label": "Cross submissions (showing 69 of 69 entries)",
+              "actual_entries": 69
+            },
+            "replace": {
+              "label": "Replacement submissions (showing 519 of 519 entries)",
+              "actual_entries": 519
+            }
+          },
+          "size_bytes": 4918591,
+          "sha256": "414efec47d1f6651a47ae254e14f345c86ed067c3e448da7dcdeac7d5766e710"
+        }
+      ],
+      "unique_html": {
+        "new": 986,
+        "cross": 69,
+        "replace": 519
+      },
+      "rss_only": {
+        "new": [],
+        "cross": [
+          "2603.07865",
+          "2604.16678",
+          "2608.15617",
+          "2611.29120",
+          "2611.30325"
+        ]
+      },
+      "html_only": {
+        "new": [],
+        "cross": []
+      }
+    },
+    "math": {
+      "rss": {
+        "last_build": "Wed, 25 Nov 2026 05:25:09 +0000",
+        "batch": "Wed, 25 Nov 2026 00:00:00 -0500",
+        "batch_utc": "2026-11-25T05:00:00+00:00",
+        "entries": {
+          "new": 416,
+          "cross": 74,
+          "replace": 246,
+          "replace-cross": 45
+        },
+        "size_bytes": 1296771,
+        "sha256": "a6ae6ec1f49ef63f60cfe394489eb062bc5c7e081c9be148564110438c37480d",
+        "url": "https://rss.arxiv.org/rss/math"
+      },
+      "html_pages": [
+        {
+          "url": "https://arxiv.org/list/math/new?skip=0&show=2000",
+          "listing": "Wednesday, 25 November 2026",
+          "nominal_total": 777,
+          "sections": {
+            "new": {
+              "label": "New submissions (showing 416 of 416 entries)",
+              "actual_entries": 416
+            },
+            "cross": {
+              "label": "Cross submissions (showing 70 of 70 entries)",
+              "actual_entries": 70
+            },
+            "replace": {
+              "label": "Replacement submissions (showing 291 of 291 entries)",
+              "actual_entries": 291
+            }
+          },
+          "size_bytes": 1891737,
+          "sha256": "b7facd74047ed9d0689e5438f53f66c7a42a78d97e3b3ad663591ae01d5764bf"
+        }
+      ],
+      "unique_html": {
+        "new": 416,
+        "cross": 70,
+        "replace": 291
+      },
+      "rss_only": {
+        "new": [],
+        "cross": [
+          "2607.09482",
+          "2609.02040",
+          "2611.21871",
+          "2611.29705"
+        ]
+      },
+      "html_only": {
+        "new": [],
+        "cross": []
+      }
+    },
+    "all": {
+      "dedup_candidates": 1454,
+      "new_any": 1361,
+      "cross_only": 93,
+      "window_utc_start": "2026-11-24T12:00:00+00:00",
+      "window_utc_end": "2026-11-25T12:00:00+00:00",
+      "schedule_basis": "https://info.arxiv.org/help/availability.html#announcement-schedule",
+      "scheduled_tuesday_2000_us_eastern_utc": "2026-11-25T01:00:00+00:00",
+      "rss_batch_not_instant": true
+    }
+  },
+  "confirmed_announcement_count": 1441,
+  "time_unconfirmed_count": 2,
+  "excluded_existing_cross_count": 11
+}

@@ -102,6 +102,39 @@
       "selected_count": 0
     },
     {
+      "date": "2026-11-25",
+      "kind": "arXiv 全量初筛精选",
+      "path": "data/arxiv/2026-11-25.json",
+      "report": "reports/arxiv/2026-11-25.md",
+      "confirmed_count": 124,
+      "pending_count": 0,
+      "candidate_count": 1317,
+      "abstract_screened_count": 1317,
+      "selected_count": 124
+    },
+    {
+      "date": "2026-11-24",
+      "kind": "arXiv 全量初筛精选",
+      "path": "data/arxiv/2026-11-24.json",
+      "report": "reports/arxiv/2026-11-24.md",
+      "confirmed_count": 259,
+      "pending_count": 0,
+      "candidate_count": 1454,
+      "abstract_screened_count": 1454,
+      "selected_count": 259
+    },
+    {
+      "date": "2026-11-23",
+      "kind": "arXiv 全量初筛精选",
+      "path": "data/arxiv/2026-11-23.json",
+      "report": "reports/arxiv/2026-11-23.md",
+      "confirmed_count": 197,
+      "pending_count": 0,
+      "candidate_count": 2485,
+      "abstract_screened_count": 2485,
+      "selected_count": 197
+    },
+    {
       "date": "2026-11-21",
       "kind": "arXiv 日报 · 无新增",
       "path": "data/arxiv/2026-11-21.json",
