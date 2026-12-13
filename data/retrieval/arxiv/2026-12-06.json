@@ -1,0 +1,111 @@
+{
+  "record_type": "public_coverage_summary",
+  "source_scope": "arxiv_only",
+  "date": "2026-12-06",
+  "window_start": "2026-12-06T12:00:00Z",
+  "window_end": "2026-12-07T12:00:00Z",
+  "counts": {
+    "candidate_count": 1180,
+    "abstract_screened_count": 1180,
+    "selected_count": 208,
+    "partial_text_review_count": 96,
+    "full_text_review_count": 0
+  },
+  "confirmed_announcement_count": 1175,
+  "unconfirmed_announcement_count": 0,
+  "official_sources": [
+    "https://arxiv.org/list/cs/recent?skip=0&show=2000",
+    "https://arxiv.org/list/cs/recent?skip=2000&show=2000",
+    "https://arxiv.org/list/cs/recent?skip=4000&show=2000",
+    "https://arxiv.org/list/math/recent?skip=0&show=2000",
+    "https://arxiv.org/list/math/recent?skip=2000&show=2000",
+    "https://arxiv.org/list/eess/recent?skip=0&show=2000",
+    "https://arxiv.org/list/quant-ph/recent?skip=0&show=2000",
+    "https://arxiv.org/list/physics/recent?skip=0&show=2000",
+    "https://arxiv.org/list/stat/recent?skip=0&show=2000",
+    "https://arxiv.org/list/econ/recent?skip=0&show=2000",
+    "https://arxiv.org/list/cond-mat/recent?skip=0&show=2000",
+    "https://arxiv.org/list/math-ph/recent?skip=0&show=2000",
+    "https://arxiv.org/list/hep-th/recent?skip=0&show=2000",
+    "https://arxiv.org/list/q-fin/recent?skip=0&show=2000",
+    "https://arxiv.org/list/q-bio/recent?skip=0&show=2000",
+    "https://arxiv.org/list/nlin/recent?skip=0&show=2000",
+    "https://arxiv.org/list/hep-lat/recent?skip=0&show=2000",
+    "https://arxiv.org/list/gr-qc/recent?skip=0&show=2000",
+    "https://info.arxiv.org/help/availability.html"
+  ],
+  "pagination": [
+    {
+      "archive": "cs",
+      "skip": 4000,
+      "max": 2000,
+      "source": "https://arxiv.org/list/cs/recent?skip=4000&show=2000",
+      "request_start_utc": "2026-12-11T06:44:09Z",
+      "request_finish_utc": "2026-12-11T06:44:16Z",
+      "sha256": "0be9d4a20e18599669caca3fee264be76949ca4803283a7f468e1c18a7f59b7e",
+      "http_dates": [
+        "Fri, 11 Dec 2026 06:44:15 GMT",
+        "Fri, 11 Dec 2026 06:44:15 GMT"
+      ],
+      "http_statuses": [
+        "HTTP/1.1 200 OK",
+        "HTTP/2 200 "
+      ],
+      "pagination_total": 5913,
+      "sections": [
+        {
+          "heading": "Tue, 8 Dec 2026",
+          "count_in_page": 1053,
+          "count_expected": 2124,
+          "first_position": 4001,
+          "last_position": 5053
+        },
+        {
+          "heading": "Mon, 7 Dec 2026",
+          "count_in_page": 860,
+          "count_expected": 860,
+          "first_position": 5054,
+          "last_position": 5913
+        }
+      ]
+    },
+    {
+      "archive": "math",
+      "skip": 2000,
+      "max": 2000,
+      "source": "https://arxiv.org/list/math/recent?skip=2000&show=2000",
+      "request_start_utc": "2026-12-11T06:44:15Z",
+      "request_finish_utc": "2026-12-11T06:44:21Z",
+      "sha256": "ac09db8af6e0e74560f3f269e93da187173106b5ef84238cac7a761996a0fd08",
+      "http_dates": [
+        "Fri, 11 Dec 2026 06:44:21 GMT",
+        "Fri, 11 Dec 2026 06:44:21 GMT"
+      ],
+      "http_statuses": [
+        "HTTP/1.1 200 OK",
+        "HTTP/2 200 "
+      ],
+      "pagination_total": 2875,
+      "sections": [
+        {
+          "heading": "Tue, 8 Dec 2026",
+          "count_in_page": 456,
+          "count_expected": 1015,
+          "first_position": 2001,
+          "last_position": 2456
+        },
+        {
+          "heading": "Mon, 7 Dec 2026",
+          "count_in_page": 419,
+          "count_expected": 419,
+          "first_position": 2457,
+          "last_position": 2875
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "跨数学和计算机科学官方日期栏目去重后逐篇阅读 1,180 份 v1 摘要；1,175 篇交叉核定为本期首次公告，5 篇已证实早于本期，0 篇待核实未计入。精选 208 篇（局部正文 96 篇）。公告时间以官方日期栏目、原版记录及相邻批次交叉判定，只核定窗口，不给逐篇精确时刻。相邻栏目另外核读 4 篇：2 篇交叉公告属于下一期，2 篇存在跨日证据冲突（2612.07251、2612.07512），不计确认新增。",
+    "查相邻日期时另外阅读 4 篇边界摘要：其中 2 篇的学科交叉公告明确属于下一期，另 2 篇的原版与计算机科学归组日期冲突，单列为边界待核，均未计入本期确认。未获得同日 RSS 原快照。未入选只表示本期相对编辑优先级。"
+  ]
+}
