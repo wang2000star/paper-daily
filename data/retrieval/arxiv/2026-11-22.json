@@ -1,0 +1,95 @@
+{
+  "source_scope": "arxiv_only",
+  "date": "2026-11-22",
+  "window_start": "2026-11-22T12:00:00Z",
+  "window_end": "2026-11-23T12:00:00Z",
+  "counts": {
+    "candidate_count": 999,
+    "abstract_screened_count": 999,
+    "selected_count": 156,
+    "partial_text_review_count": 80,
+    "full_text_review_count": 0
+  },
+  "confirmed_announcement_count": 991,
+  "official_sources": [
+    "https://arxiv.org/list/cs/new",
+    "https://arxiv.org/list/math/new",
+    "https://rss.arxiv.org/rss/cs",
+    "https://rss.arxiv.org/rss/math",
+    "https://info.arxiv.org/help/availability.html",
+    "https://rss.arxiv.org/rss/astro-ph",
+    "https://rss.arxiv.org/rss/cond-mat",
+    "https://rss.arxiv.org/rss/eess",
+    "https://rss.arxiv.org/rss/gr-qc",
+    "https://rss.arxiv.org/rss/hep-lat",
+    "https://rss.arxiv.org/rss/hep-ph",
+    "https://rss.arxiv.org/rss/hep-th",
+    "https://rss.arxiv.org/rss/nlin",
+    "https://rss.arxiv.org/rss/physics",
+    "https://rss.arxiv.org/rss/q-bio",
+    "https://rss.arxiv.org/rss/q-fin",
+    "https://rss.arxiv.org/rss/quant-ph",
+    "https://rss.arxiv.org/rss/stat"
+  ],
+  "pagination": {
+    "cs": {
+      "headings_counts": [
+        [
+          "Showing new listings for Monday, 23 November 2026",
+          0
+        ],
+        [
+          "New submissions (showing 648 of 648 entries)",
+          648
+        ],
+        [
+          "Cross submissions (showing 63 of 63 entries)",
+          63
+        ],
+        [
+          "Replacement submissions (showing 424 of 424 entries)",
+          424
+        ]
+      ],
+      "list_only": [],
+      "rss_only": [
+        "2605.17170",
+        "2611.26504"
+      ],
+      "list_new_cross_rows": 711,
+      "rss_new_cross_rows": 713
+    },
+    "math": {
+      "headings_counts": [
+        [
+          "Showing new listings for Monday, 23 November 2026",
+          0
+        ],
+        [
+          "New submissions (showing 300 of 300 entries)",
+          300
+        ],
+        [
+          "Cross submissions (showing 52 of 52 entries)",
+          52
+        ],
+        [
+          "Replacement submissions (showing 244 of 244 entries)",
+          244
+        ]
+      ],
+      "list_only": [],
+      "rss_only": [
+        "2611.26229"
+      ],
+      "list_new_cross_rows": 352,
+      "rss_new_cross_rows": 353
+    }
+  },
+  "limitations": [
+    "首次公开以官方公告批次而非 v1 提交日计；官方 RSS 批次不是逐篇精确上线。",
+    "只覆盖 arXiv cs 和 math 官方新公告与其交叉分类。仅为核对首次公告，补看交叉稿主学科 RSS。",
+    "学术摘要为原创概括；局部正文核读不是实验复现或完整证明审核。"
+  ],
+  "record_type": "public_coverage_summary"
+}
