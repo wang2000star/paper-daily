@@ -1,7 +1,20 @@
 {
   "schema_version": 3,
-  "latest": "2026-12-15",
+  "latest": "2026-12-16",
   "issues": [
+    {
+      "date": "2026-12-16",
+      "kind": "arXiv 全量初筛精选",
+      "path": "data/arxiv/2026-12-16.json",
+      "report": "reports/arxiv/2026-12-16.md",
+      "confirmed_count": 617,
+      "pending_count": 0,
+      "candidate_count": 1474,
+      "abstract_screened_count": 1474,
+      "actual_complete_abstract_read_count": 1486,
+      "confirmed_first_announcement_count": 1474,
+      "selected_count": 617
+    },
     {
       "date": "2026-12-15",
       "kind": "arXiv 全量初筛精选",
