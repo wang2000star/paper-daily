@@ -1,0 +1,106 @@
+{
+  "record_type": "public_coverage_summary",
+  "source_scope": "arxiv_only",
+  "date": "2026-12-19",
+  "window_start": "2026-12-19T12:00:00Z",
+  "window_end": "2026-12-20T12:00:00Z",
+  "counts": {
+    "candidate_count": 0,
+    "abstract_screened_count": 0,
+    "selected_count": 0,
+    "partial_text_review_count": 0,
+    "full_text_review_count": 0
+  },
+  "actual_complete_abstract_read_count": 0,
+  "confirmed_first_announcement_count": 0,
+  "confirmed_announcement_count": 0,
+  "unconfirmed_announcement_count": 0,
+  "official_sources": [
+    "https://rss.arxiv.org/rss/cs",
+    "https://arxiv.org/list/cs/new?skip=0&show=2000",
+    "https://rss.arxiv.org/rss/math",
+    "https://arxiv.org/list/math/new?skip=0&show=2000",
+    "https://info.arxiv.org/help/availability.html#announcement-schedule"
+  ],
+  "pagination": {
+    "cs": "抓取官方 /list/cs/new 一页，三分段均完整（1598 条）。日期标签为 12 月 18 日，编号与前一期截止后保存的官方列表完全一致，所属公告批次早于本期窗口。",
+    "math": "抓取官方 /list/math/new 一页，三分段均完整（988 条）。日期标签为 12 月 18 日，编号与前一期截止后保存的官方列表完全一致，所属公告批次早于本期窗口。"
+  },
+  "limitations": [
+    "本期确认首次公告 0 篇，实际摘要初筛 0 篇，精选 0 篇。计算机科学和数学的官方 RSS 均无条目；新稿列表仍是窗口开始前的上一批。arXiv 在美东周五和周六不安排常规公告。",
+    "核对的是截止后的官方公告快照，不是逐篇访问时间的独立测量。"
+  ],
+  "zero_inventory_verification": {
+    "complete": true,
+    "confirmed_new_count": 0,
+    "checked_at": "2026-12-20T12:00:07.229791+00:00",
+    "official_sources": [
+      {
+        "url": "https://rss.arxiv.org/rss/cs",
+        "http_status": 200,
+        "checked_at": "2026-12-20T12:00:07+00:00",
+        "sha256": "e3f881e15edabc6b78e7c8e9525ff7f4f98debb461addf409c6cda3c969e311e",
+        "bytes": 880,
+        "http_cache_age_seconds": 25206,
+        "item_count": 0,
+        "pubDate": "Sun, 20 Dec 2026 00:00:00 -0500",
+        "lastBuildDate": "Sun, 20 Dec 2026 05:00:00 +0000"
+      },
+      {
+        "url": "https://arxiv.org/list/cs/new?skip=0&show=2000",
+        "http_status": 200,
+        "checked_at": "2026-12-20T12:00:05+00:00",
+        "sha256": "ffda8b12bc8edb9702e5383424874847d6abd06b111d7055eb06f30317d3d612",
+        "bytes": 5037126,
+        "http_cache_age_seconds": 174978,
+        "listing_date_label": "Friday, 18 December 2026",
+        "listing_count": 1598,
+        "sections": {
+          "new": 1006,
+          "cross": 77,
+          "replacement": 515
+        },
+        "matches_previous_ordered_id_roster": true,
+        "prior_rss_batch_utc": "2026-12-18T05:00:00Z"
+      },
+      {
+        "url": "https://rss.arxiv.org/rss/math",
+        "http_status": 200,
+        "checked_at": "2026-12-20T12:00:07+00:00",
+        "sha256": "f37b1dfffbdb9b07454895b5e8eb72407f8915d53038b9c6b1c4d879d5cd8287",
+        "bytes": 888,
+        "http_cache_age_seconds": 25205,
+        "item_count": 0,
+        "pubDate": "Sun, 20 Dec 2026 00:00:00 -0500",
+        "lastBuildDate": "Sun, 20 Dec 2026 05:00:02 +0000"
+      },
+      {
+        "url": "https://arxiv.org/list/math/new?skip=0&show=2000",
+        "http_status": 200,
+        "checked_at": "2026-12-20T12:00:05+00:00",
+        "sha256": "02ae9b77437c21187502d3384a69a2dcb7f6361e073c4599c3ff9a0c4996d37d",
+        "bytes": 2415248,
+        "http_cache_age_seconds": 194759,
+        "listing_date_label": "Friday, 18 December 2026",
+        "listing_count": 988,
+        "sections": {
+          "new": 554,
+          "cross": 88,
+          "replacement": 346
+        },
+        "matches_previous_ordered_id_roster": true,
+        "prior_rss_batch_utc": "2026-12-18T05:00:00Z"
+      },
+      {
+        "url": "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "http_status": 200,
+        "checked_at": "2026-12-20T12:00:01+00:00",
+        "sha256": "e054afc2f04462318839cc5eca7d42843dbb5161ce7a791dde2e1f586d29a990",
+        "bytes": 90929,
+        "http_cache_age_seconds": 1398,
+        "schedule_note": "美东周五、周六无常规公告。本期覆盖美东周六 07:00 至周日 07:00，早于周日 20:00 的下一次常规公告。"
+      }
+    ],
+    "pending_boundary_items": 0
+  }
+}
