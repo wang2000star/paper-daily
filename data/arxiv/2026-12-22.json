@@ -6096,7 +6096,7 @@
         "Guoqiang Li"
       ],
       "source": "arxiv",
-      "url": "https://arxiv.org/abs/2612.35979v1",
+      "url": "https://arxiv.org/html/2612.35979v1",
       "original_url": "https://arxiv.org/abs/2612.35979v1",
       "first_date": "2026-12-23",
       "first_date_kind": "announcement",
@@ -6126,7 +6126,7 @@
       "problem": "给出邻接矩阵的任意无色简单图，能否在低于准多项式对数平方指数时间判同构？",
       "method": "局部部分之间的双射兼容性用共同延拓定理合并，线性搜索和改变域的分支代价用维数与交替截面下降摊销。",
       "result": "作者声称单一确定性多带图灵机在2^{o((log₂(n+2))²)}位时间内判定，正例同时返回一个同构与目标自同构群生成元。",
-      "limitations": "官方RSS及列表摘要与准群稿.35992重复，但该稿官方v1正文摘要及定理1.1明确为一般无色简单图；未独立审计证明。原文明确不提供固定幂次节省或多项式时间。",
+      "limitations": "官方RSS、列表及摘要页的摘要与准群稿.35992重复，但该稿官方v1正文摘要及定理1.1明确为一般无色简单图；未独立审计证明。原文明确不提供固定幂次节省或多项式时间。 原始论文链接指向正确的v1正文；摘要页仅供提交记录核对。",
       "overview": "作者声称单一确定性多带图灵机在2^{o((log₂(n+2))²)}位时间内判定，正例同时返回一个同构与目标自同构群生成元。",
       "reading_depth": "partial",
       "author_intro": "以 arXiv 论文署名为准；个人现职及研究经历未核实。",
@@ -83178,7 +83178,7 @@
       "problem": "最大度 d 图同构是否有量子固定参数可处理算法？",
       "method": "作者构造依赖最大度的量子算法，摘要未披露全部证明。",
       "result": "复杂度 poly(n,d^{log d})，当 d=2^{O(√log n)} 时量子多项式。",
-      "limitations": "非一般图同构多项式算法，非经典 FPT；待审查量子模型。",
+      "limitations": "本稿给出量子 FPT 算法，并非任意图的多项式时间算法。v1 正文脚注 1 引述 Ye、Chu、Lin 的同期经典预印本，后者主张相同渐近上界；不能据此宣称量子算法相对该经典预印本有渐近加速。两稿均未独立审计。",
       "overview": "复杂度 poly(n,d^{log d})，当 d=2^{O(√log n)} 时量子多项式。",
       "reading_depth": "partial",
       "author_intro": "以 arXiv 论文署名为准；个人现职及研究经历未核实。",
@@ -83196,9 +83196,9 @@
       "public_time_precision": "rss_batch_timestamp",
       "date_note": "arXiv RSS 将该批次标作当地日期的午夜，不是单篇首次公开的实测时刻。",
       "evidence_urls": [
+        "https://arxiv.org/html/2612.37693v1",
         "https://arxiv.org/abs/2612.37693v1",
-        "https://rss.arxiv.org/rss/quant-ph",
-        "https://arxiv.org/html/2612.37693v1"
+        "https://rss.arxiv.org/rss/quant-ph"
       ],
       "selection_stage": "full_inventory_abstract_screening",
       "why_selected": "图同构最大度参数的量子 FPT 算法主张，必须明确输入及复杂度范围。",
@@ -83214,10 +83214,10 @@
         "content_urls": [
           "https://arxiv.org/html/2612.37693v1"
         ],
-        "scope": "§1.1定理1.1、§1.2证明概览、§1.3 AI声明",
+        "scope": "§1.1定理1.1、§1.2证明概览、§1.3 AI声明；正文摘要脚注1及参考文献[YCL26]",
         "method_evidence": "将简单无向图邻接矩阵编码为二进字符串同构，通过量子轨道态减少经典递归开销。",
         "result_evidence": "最大度≤d、d≥2 时量子时间 d^{O(log d)}n^{O(1)}，因此特定次指数度范围量子多项式。",
-        "conditions_evidence": "非通用 GI 多项式时间，非经典算法；作者披露 AI 并称部分证明表述将完善。"
+        "conditions_evidence": "非通用 GI 多项式时间；本稿采用量子模型，脚注1明确引述同期经典同界主张；作者披露 AI 并称部分证明表述将完善。"
       },
       "reading_note": "核读所列正文，未完整审计证明或复现实验。"
     },
