@@ -8412,9 +8412,11 @@
       "reading_depth": "partial",
       "author_intro": "以 arXiv 论文署名为准；个人现职及研究经历未核实。",
       "author_institutions": [
-        "所读 arXiv 材料中未核实署名机构。"
+        "University of Science and Technology of China（中国科学技术大学）"
       ],
-      "affiliation_sources": [],
+      "affiliation_sources": [
+        "https://arxiv.org/pdf/2612.39536v1"
+      ],
       "eligibility": "confirmed",
       "public_at": "2026-12-24T05:00:00Z",
       "public_time_source": "https://rss.arxiv.org/rss/cs",
@@ -11963,9 +11965,11 @@
       "reading_depth": "partial",
       "author_intro": "以 arXiv 论文署名为准；个人现职及研究经历未核实。",
       "author_institutions": [
-        "所读 arXiv 材料中未核实署名机构。"
+        "HKUST（香港科技大学）"
       ],
-      "affiliation_sources": [],
+      "affiliation_sources": [
+        "https://arxiv.org/html/2612.39087v1"
+      ],
       "eligibility": "confirmed",
       "public_at": "2026-12-24T05:00:00Z",
       "public_time_source": "https://rss.arxiv.org/rss/cs",
@@ -35014,9 +35018,11 @@
       "reading_depth": "partial",
       "author_intro": "以 arXiv 论文署名为准；个人现职及研究经历未核实。",
       "author_institutions": [
-        "所读 arXiv 材料中未核实署名机构。"
+        "Samsung Research, Samsung Electronics（三星电子）"
       ],
-      "affiliation_sources": [],
+      "affiliation_sources": [
+        "https://arxiv.org/html/2612.38485v1"
+      ],
       "eligibility": "confirmed",
       "public_at": "2026-12-24T05:00:00Z",
       "public_time_source": "https://rss.arxiv.org/rss/cs",
