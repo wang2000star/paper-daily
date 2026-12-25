@@ -65,10 +65,16 @@ function toggleSummary(event){
  article.querySelector('.toggle-label').textContent=expanded?tr("Hide notes", '收起总结'):tr("Show notes", '展开总结');
 }
 function syncURL(){const q=new URLSearchParams();q.set('date',$('#issue-select').value);for(const id of ['arxiv-group','category','depth','search'])if($('#'+id).value)q.set(id,$('#'+id).value);history.replaceState(null,'','?'+q.toString()+location.hash);updateSwitch();}
+function searchArxivId(q){
+ const url=q.match(/^https?:\/\/(?:www\.)?arxiv\.org\/(abs|html|pdf)\/([^?#]+)(?:[?#].*)?$/);
+ const raw=url?(url[1]==='pdf'?url[2].replace(/\.pdf$/,''):url[2]):q.replace(/^arxiv[:-]\s*/,'');
+ const id=raw.match(/^(\d{4}\.\d{4,5})(?:v[1-9]\d*)?$/);
+ return id?'arxiv-'+id[1]:'';
+}
 function render(){
  if(!issue)return;
- const q=$('#search').value.trim().toLowerCase();
- const matches=p=>(!$('#arxiv-group').value||p.arxiv_group===$('#arxiv-group').value)&&(!$('#category').value||p.canonical_primary_category===$('#category').value)&&(!$('#depth').value||depth(p)===$('#depth').value)&&(!q||[p.title,p.title_zh,...list(p.authors),...list(p.arxiv_categories).map(categoryLabel),p.problem,p.result].join(' ').toLowerCase().includes(q));
+ const q=$('#search').value.trim().toLowerCase(), arxivId=searchArxivId(q);
+ const matches=p=>(!$('#arxiv-group').value||p.arxiv_group===$('#arxiv-group').value)&&(!$('#category').value||p.canonical_primary_category===$('#category').value)&&(!$('#depth').value||depth(p)===$('#depth').value)&&(!q||(arxivId?p.id===arxivId:[p.title,p.title_zh,...list(p.authors),...list(p.arxiv_categories).map(categoryLabel),p.problem,p.result].join(' ').toLowerCase().includes(q)));
  const filtered=issue.papers.filter(matches),pending=list(issue.pending_papers).filter(matches);
  function sections(papers){if(!papers.length)return `<p class="empty">${tr("No matches. Change or clear your filters.", "没有符合这些筛选条件的论文。请调整条件或清除筛选。")}</p>`;return Object.keys(taxonomy.groups).filter(g=>papers.some(p=>p.arxiv_group===g)).map(g=>{const ps=papers.filter(p=>p.arxiv_group===g),codes=[...new Set(ps.map(p=>p.canonical_primary_category))].sort();return `<section class="arxiv-group" data-arxiv-group="${esc(g)}" aria-label="${esc(groupLabel(g))}"><h2 class="group-heading">${esc(groupLabel(g))} <small>${ps.length}</small></h2>${codes.map(code=>{const rows=ps.filter(p=>p.canonical_primary_category===code),archive=rows[0].arxiv_archive,archiveName=taxonomy.archives[archive]?.name;return `<section class="arxiv-category" data-arxiv-category="${esc(code)}" data-arxiv-archive="${esc(archive)}" aria-label="${esc(categoryLabel(code))}">${g==='physics'&&archiveName&&archive!==code?`<p class="archive-label">${esc(archiveName)}</p>`:''}<h3 class="category-heading">${esc(categoryLabel(code))} <small>${rows.length}</small></h3>${rows.map(card).join('')}</section>`;}).join('')}</section>`;}).join('');}
  $('#results-heading').textContent=tr("Browse by primary category", '按 arXiv 主分类浏览');
@@ -79,8 +85,30 @@ function render(){
  $('#pending-count').textContent=`${tr("Showing ", "显示 ")}${pending.length} / ${list(issue.pending_papers).length}${tr(" pending dates, excluded from the total", " 篇时间待核实；不计入确认新增")}`;
  $('#pending-results').innerHTML=sections(pending);syncURL();
 }
+function clearIssueView(){
+ issue=null;expandedPapers.clear();
+ for(const id of ['issue-meta','count','coverage-list','pending-count','pending-results']) $('#'+id).textContent='';
+ for(const id of ['pending-section','issue-editorial','markdown-link','retrieval-link']) $('#'+id).hidden=true;
+ for(const id of ['markdown-link','retrieval-link']) $('#'+id).removeAttribute('href');
+}
+function showUnpublished(date,latest){
+ ++request;clearIssueView();
+ const select=$('#issue-select'), option=document.createElement('option');
+ option.value=date;option.textContent=date+' · '+tr('Unpublished','未发布');option.disabled=true;
+ select.prepend(option);select.value=date;
+ $('#issue-meta').textContent=date+' · AoE';
+ $('#results').replaceChildren();
+ const note=document.createElement('p');note.className='empty';
+ note.textContent=tr('No issue has been published for this date.','该日期尚无已发布日报。');
+ $('#results').append(note);
+ if(issueRefs.has(latest)){
+  const link=document.createElement('a');link.href='?'+new URLSearchParams({date:latest});
+  link.textContent=tr('View the latest published issue','查看最新已发布日报');
+  $('#results').append(link);
+ }
+}
 async function loadIssue(date,initial=false){
- const token=++request;$('#results').innerHTML=`<p>${tr("Loading digest\u2026", "正在读取日报…")}</p>`;$('#pending-section').hidden=true;$('#pending-results').innerHTML='';
+ const token=++request;clearIssueView();if(!initial)syncURL();$('#results').innerHTML=`<p>${tr("Loading digest…", "正在读取日报…")}</p>`;
  try{
   const ref=issueRefs.get(date);if(!ref)throw Error(tr("Issue date not found", '该日期不在 arXiv 日报索引中'));
   const res=await fetch(ref.path);if(!res.ok)throw Error(tr("Issue unavailable", '日报文件暂时不可用'));const data=await res.json();if(token!==request)return;
@@ -89,7 +117,7 @@ async function loadIssue(date,initial=false){
   const allPapers=[...issue.papers,...issue.pending_papers];$('#issue-editorial').textContent=issue.editorial_note||'';$('#issue-editorial').hidden=!zh||!issue.editorial_note;
   $('#issue-meta').innerHTML=`<span class="meta-pill">${esc(issue.date)}</span><span class="meta-pill">${issue.papers.length}${tr(" selected papers", " 篇 arXiv 精选论文")}</span>${issue.pending_papers.length?`<span class="meta-pill">${issue.pending_papers.length}${tr(" pending dates", " 篇时间待核实")}</span>`:''}<span class="meta-pill">${esc(issue.window_label)}</span>`;
   selectOptions($('#arxiv-group'),Object.keys(taxonomy.groups).filter(g=>allPapers.some(p=>p.arxiv_group===g)).map(value=>({value,label:groupLabel(value)})),tr("All groups", '全部学科组'));categoryOptions();
-  $('#markdown-link').href=ref.report;$('#retrieval-link').href=issue.retrieval_log;
+  if(ref.report){$('#markdown-link').href=ref.report;$('#markdown-link').hidden=false;}if(issue.retrieval_log){$('#retrieval-link').href=issue.retrieval_log;$('#retrieval-link').hidden=false;}
   $('#coverage-list').innerHTML=list(issue.coverage).filter(c=>c.id==='arxiv'&&c.public_display===true).map(c=>`<div class="coverage-item"><div><strong><a href="${safeURL(c.url)}">arXiv</a></strong><span class="state">${esc(c.status)}</span></div><div><p>${esc(c.scope)}</p><p>${esc(c.note)}</p></div></div>`).join('');
   if(initial){const qs=new URLSearchParams(location.search);for(const id of ['arxiv-group','category','depth','search'])if(qs.has(id))$('#'+id).value=qs.get(id);categoryOptions();}
   render();
@@ -97,12 +125,14 @@ async function loadIssue(date,initial=false){
 }
 async function init(){
  try{
-  const [ir,sr,tr]=await Promise.all([fetch('data/issues.json'),fetch('data/sources.json'),fetch('data/arxiv-taxonomy.json')]);if(!ir.ok||!sr.ok||!tr.ok)throw Error(tr("Index unavailable", '目录加载失败'));const manifest=await ir.json(),catalog=await sr.json();taxonomy=await tr.json();
+  const [ir,sr,tar]=await Promise.all([fetch('data/issues.json'),fetch('data/sources.json'),fetch('data/arxiv-taxonomy.json')]);if(!ir.ok||!sr.ok||!tar.ok)throw Error(tr("Index unavailable", '目录加载失败'));const manifest=await ir.json(),catalog=await sr.json();taxonomy=await tar.json();
   if(manifest.source_scope!=='arxiv_only')throw Error(tr("Unexpected index scope", '日报索引范围不匹配'));
   sources=Object.fromEntries(catalog.sources.filter(s=>s.id==='arxiv').map(s=>[s.id,s]));issueRefs=new Map(manifest.issues.map(i=>[i.date,i]));
   $('#issue-select').innerHTML=manifest.issues.map(i=>`<option value="${esc(i.date)}">${esc(i.date)}${zh&&i.kind?' · '+esc(i.kind):''}</option>`).join('');
   if(!manifest.issues.length){$('#issue-select').innerHTML=`<option>${tr("No published issues", "暂无已发布日报")}</option>`;$('.controls').hidden=true;$('#issue-meta').textContent=tr("Daily at midnight AoE", 'AOE（UTC−12）每日 24:00 更新 · 北京时间次日 20:00');$('#results').innerHTML=`<p class="empty">${tr("No issues available yet.", "暂无已结束窗口的 arXiv 日报。")}</p>`;$('#markdown-link').hidden=true;$('#retrieval-link').hidden=true;return;}
-  const wanted=new URLSearchParams(location.search).get('date');$('#issue-select').value=issueRefs.has(wanted)?wanted:manifest.latest;await loadIssue($('#issue-select').value,true);
+  const wanted=new URLSearchParams(location.search).get('date');
+  if(wanted&&!issueRefs.has(wanted)){showUnpublished(wanted,manifest.latest);return;}
+  $('#issue-select').value=wanted||manifest.latest;await loadIssue($('#issue-select').value,true);
  }catch(e){$('#results').innerHTML=`<p class="error">${esc(e.message)}${tr(". Try again later or visit the GitHub archive.", "。请稍后刷新或查看 GitHub 归档。")}</p>`;$('#issue-meta').textContent=tr("Digest unavailable", '暂时无法读取日报');}
 }
 $('#results').addEventListener('click',toggleSummary);$('#pending-results').addEventListener('click',toggleSummary);
