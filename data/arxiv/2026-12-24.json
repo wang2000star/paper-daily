@@ -66075,15 +66075,17 @@
         "read_confirmed": true,
         "scope": "本期完整 v1 摘要审读。"
       },
-      "code_status": "所读 arXiv 材料未核实公开代码链接。",
+      "code_status": "arXiv v1 第10节给出 Lean 4 形式化源码链接；仅核对论文中的链接和形式化说明，未访问外站或重跑构建。",
+      "code_url": "https://github.com/VorotnikovIgor/paz-linear",
+      "code_urls": ["https://github.com/VorotnikovIgor/paz-linear"],
       "substantive_review": {
         "content_urls": [
           "https://arxiv.org/html/2612.41381v1"
         ],
-        "scope": "定理1.1及§2–6",
+        "scope": "定理1.1、§2–6及§10（形式化说明）",
         "method_evidence": "词空间增长、商上的循环作用以及正常词计数。",
         "result_evidence": "任意域生成全Mn，ℓ≤3n/√2−2；n≤33或奇n≤43给2n−2。",
-        "conditions_evidence": "一般Paz锐界仍未证明；Lean据作者未重跑。"
+        "conditions_evidence": "一般Paz锐界仍未证明；作者说明三项上界已形式化，并描述标准公理检查；未独立执行 Lean。"
       },
       "reading_note": "核读所列正文，未完整审计证明或复现实验。"
     },
