@@ -107,6 +107,11 @@ function showUnpublished(date,latest){
   $('#results').append(link);
  }
 }
+function issueFailureLink(date){
+ const report=issueRefs.get(date)?.report;
+ if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||report!==`reports/arxiv/${date}.md`)return '';
+ return ` <a href="${esc(report)}" download>${tr("Download this date’s Markdown digest", "下载该日期的 Markdown 日报")}</a>`;
+}
 async function loadIssue(date,initial=false){
  const token=++request;clearIssueView();if(!initial)syncURL();$('#results').innerHTML=`<p>${tr("Loading digest…", "正在读取日报…")}</p>`;
  try{
@@ -121,7 +126,7 @@ async function loadIssue(date,initial=false){
   $('#coverage-list').innerHTML=list(issue.coverage).filter(c=>c.id==='arxiv'&&c.public_display===true).map(c=>`<div class="coverage-item"><div><strong><a href="${safeURL(c.url)}">arXiv</a></strong><span class="state">${esc(c.status)}</span></div><div><p>${esc(c.scope)}</p><p>${esc(c.note)}</p></div></div>`).join('');
   if(initial){const qs=new URLSearchParams(location.search);for(const id of ['arxiv-group','category','depth','search'])if(qs.has(id))$('#'+id).value=qs.get(id);categoryOptions();}
   render();
- }catch(e){if(token===request){issue=null;$('#results').innerHTML=`<p class="error">${esc(e.message)}${tr(". Refresh or visit reports/arxiv on GitHub.", "。请刷新重试，或通过 GitHub reports/arxiv 目录阅读日报。")}</p>`;$('#count').textContent=tr("Could not load", '加载失败');}}
+ }catch(e){if(token===request){issue=null;$('#results').innerHTML=`<p class="error">${esc(e.message)}${tr(". Refresh and retry.", "。请刷新重试。")}${issueFailureLink(date)}</p>`;$('#count').textContent=tr("Could not load", '加载失败');}}
 }
 async function init(){
  try{
