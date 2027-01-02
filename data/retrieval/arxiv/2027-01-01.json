@@ -1,0 +1,110 @@
+{
+  "record_type": "public_coverage_summary",
+  "source_scope": "arxiv_only",
+  "date": "2027-01-01",
+  "window_start": "2027-01-01T12:00:00Z",
+  "window_end": "2027-01-02T12:00:00Z",
+  "counts": {
+    "candidate_count": 0,
+    "abstract_screened_count": 0,
+    "selected_count": 0,
+    "partial_text_review_count": 0,
+    "full_text_review_count": 0
+  },
+  "actual_complete_abstract_read_count": 0,
+  "confirmed_first_announcement_count": 0,
+  "confirmed_announcement_count": 0,
+  "unconfirmed_announcement_count": 0,
+  "official_sources": [
+    "https://rss.arxiv.org/rss/cs",
+    "https://arxiv.org/list/cs/new?skip=0&show=2000",
+    "https://rss.arxiv.org/rss/math",
+    "https://arxiv.org/list/math/new?skip=0&show=2000",
+    "https://info.arxiv.org/help/availability.html#announcement-schedule"
+  ],
+  "pagination": {
+    "cs": "抓取官方 /list/cs/new 一页，三分段均完整（1400 条）。日期标签为 1 月 1 日，编号与前一期截止后保存的官方列表完全一致，所属公告批次早于本期窗口。",
+    "math": "抓取官方 /list/math/new 一页，三分段均完整（1100 条）。日期标签为 1 月 1 日，编号与前一期截止后保存的官方列表完全一致，所属公告批次早于本期窗口。"
+  },
+  "limitations": [
+    "本期确认首次公告 0 篇，实际摘要初筛 0 篇，精选 0 篇。计算机科学和数学的官方 RSS 均无条目；新稿列表仍是窗口开始前的上一批。本期为美东周五至周六窗口，官方公告日程列出元旦假期。",
+    "核对的是截止后的官方公告快照，不是逐篇访问时间的独立测量。"
+  ],
+  "zero_inventory_verification": {
+    "complete": true,
+    "confirmed_new_count": 0,
+    "checked_at": "2027-01-02T12:02:19.106761+00:00",
+    "official_sources": [
+      {
+        "url": "https://rss.arxiv.org/rss/cs",
+        "http_status": 200,
+        "checked_at": "2027-01-02T12:01:14+00:00",
+        "sha256": "ce3d4949e970fc6d0d3ef9eb3c26bc90a0bfb56ad9e61103d692493c012080d8",
+        "bytes": 880,
+        "http_cache_age_seconds": 25272,
+        "item_count": 0,
+        "pubDate": "Sat, 02 Jan 2027 00:00:00 -0500",
+        "lastBuildDate": "Sat, 02 Jan 2027 05:00:02 +0000"
+      },
+      {
+        "url": "https://arxiv.org/list/cs/new?skip=0&show=2000",
+        "http_status": 200,
+        "checked_at": "2027-01-02T12:01:13+00:00",
+        "sha256": "05106595d861f60bbdc68a7f02810a0a1a321269a2dc680af786d9b5d61e7a66",
+        "bytes": 4280372,
+        "http_cache_age_seconds": 109447,
+        "listing_date_label": "Friday, 1 January 2027",
+        "listing_count": 1400,
+        "sections": {
+          "new": 803,
+          "cross": 84,
+          "replacement": 513
+        },
+        "matches_previous_ordered_id_roster": true,
+        "prior_listing_sha256": "05106595d861f60bbdc68a7f02810a0a1a321269a2dc680af786d9b5d61e7a66",
+        "prior_rss_sha256": "eace5445726b5b901bd5142cc1b63d9a041c5786c82681adff37a98e67dba1e0",
+        "prior_rss_batch_utc": "2027-01-01T05:00:00Z"
+      },
+      {
+        "url": "https://rss.arxiv.org/rss/math",
+        "http_status": 200,
+        "checked_at": "2027-01-02T12:01:14+00:00",
+        "sha256": "babf21eddfb9ac2ec85f65cc0ab41ca7b5a29e7a2e095e1a617632a82a9afbd2",
+        "bytes": 888,
+        "http_cache_age_seconds": 25274,
+        "item_count": 0,
+        "pubDate": "Sat, 02 Jan 2027 00:00:00 -0500",
+        "lastBuildDate": "Sat, 02 Jan 2027 05:00:00 +0000"
+      },
+      {
+        "url": "https://arxiv.org/list/math/new?skip=0&show=2000",
+        "http_status": 200,
+        "checked_at": "2027-01-02T12:01:13+00:00",
+        "sha256": "b88975039c6880054f951762bb8a531482f9d7fa0f05fc00dfb61c7079c58738",
+        "bytes": 2723702,
+        "http_cache_age_seconds": 109253,
+        "listing_date_label": "Friday, 1 January 2027",
+        "listing_count": 1100,
+        "sections": {
+          "new": 666,
+          "cross": 115,
+          "replacement": 319
+        },
+        "matches_previous_ordered_id_roster": true,
+        "prior_listing_sha256": "b88975039c6880054f951762bb8a531482f9d7fa0f05fc00dfb61c7079c58738",
+        "prior_rss_sha256": "1db0431e463141a4a4e99037490472a0a9ac6032912ed945415d8f2adf2fd9db",
+        "prior_rss_batch_utc": "2027-01-01T05:00:00Z"
+      },
+      {
+        "url": "https://info.arxiv.org/help/availability.html#announcement-schedule",
+        "http_status": 200,
+        "checked_at": "2027-01-02T12:01:10+00:00",
+        "sha256": "e054afc2f04462318839cc5eca7d42843dbb5161ce7a791dde2e1f586d29a990",
+        "bytes": 90929,
+        "http_cache_age_seconds": 0,
+        "schedule_note": "本期覆盖美东周五 07:00 至周六 07:00，官方列出1月1日为假日，并说明通常周五和周六无公告；本期零新增结论依据截止后两份 RSS 为空和完整列表仍为窗口前批次，不单凭假日推断。"
+      }
+    ],
+    "pending_boundary_items": 0
+  }
+}
